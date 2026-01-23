@@ -8,4 +8,4 @@ How to Run
 2. Open your terminal or command prompt.
 3. Navigate to the folder where the `hello_world.py` file is located.
 4. Run the program by typing:python hello_world.py
-5.Output:Hello, World
+5. Output:Hello, World
